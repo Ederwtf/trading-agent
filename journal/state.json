@@ -7,13 +7,13 @@
       "vol 20d 26.1% > 20.0%"
     ],
     "metrics": {
-      "spy_price": 722.42,
-      "spy_sma200": 734.99,
+      "spy_price": 724.46,
+      "spy_sma200": 735.19,
       "above_sma200": false,
       "vol_20d": 26.1,
       "vol_60d": 20.2,
-      "drawdown_60d": -7.28,
-      "vixy_ratio": 1.11
+      "drawdown_60d": -7.01,
+      "vixy_ratio": 1.07
     },
     "policy": {
       "allow_entries": false,
@@ -21,18 +21,18 @@
       "min_confidence": 1.0
     },
     "degraded": false,
-    "updated": "2026-12-08T12:12:44.481083-05:00"
+    "updated": "2026-12-09T10:29:02.488775-05:00"
   },
   "macro": {
-    "allow_entries": true,
+    "allow_entries": false,
     "reasons": [
-      "pr\u00f3ximo FOMC en 1 d\u00eda(s)",
+      "d\u00eda de anuncio del FOMC (2026-12-09)",
       "COT non-comm neto corto (-2.0% del OI, 2026-12-01)"
     ],
     "fomc": {
       "in_meeting": true,
-      "announcement_today": false,
-      "days_to_next": 1,
+      "announcement_today": true,
+      "days_to_next": 0,
       "next_meeting": "2026-12-09",
       "calendar_ok": true
     },
@@ -43,6 +43,6 @@
       "net_pct_oi": -2.0,
       "bias": "corto"
     },
-    "updated": "2026-12-08T12:12:46.894355-05:00"
+    "updated": "2026-12-09T10:29:11.075595-05:00"
   }
 }
