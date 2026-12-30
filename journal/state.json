@@ -4,16 +4,16 @@
   "regime": {
     "label": "panic",
     "reasons": [
-      "vol 20d 20.3% > 20.0%"
+      "vol 20d 20.1% > 20.0%"
     ],
     "metrics": {
-      "spy_price": 736.15,
-      "spy_sma200": 737.75,
+      "spy_price": 731.89,
+      "spy_sma200": 738.07,
       "above_sma200": false,
-      "vol_20d": 20.3,
+      "vol_20d": 20.1,
       "vol_60d": 22.3,
-      "drawdown_60d": -5.51,
-      "vixy_ratio": 0.9
+      "drawdown_60d": -6.06,
+      "vixy_ratio": 0.91
     },
     "policy": {
       "allow_entries": false,
@@ -21,7 +21,7 @@
       "min_confidence": 1.0
     },
     "degraded": false,
-    "updated": "2026-12-29T15:45:17.874035-05:00"
+    "updated": "2026-12-30T11:30:14.221042-05:00"
   },
   "macro": {
     "allow_entries": true,
@@ -43,6 +43,6 @@
       "net_pct_oi": -6.0,
       "bias": "corto"
     },
-    "updated": "2026-12-29T15:45:19.327534-05:00"
+    "updated": "2026-12-30T11:30:15.425713-05:00"
   }
 }
