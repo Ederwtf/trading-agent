@@ -4,16 +4,16 @@
   "regime": {
     "label": "panic",
     "reasons": [
-      "vol 20d 20.1% > 20.0%"
+      "vol 20d 20.8% > 20.0%"
     ],
     "metrics": {
-      "spy_price": 731.89,
-      "spy_sma200": 738.07,
+      "spy_price": 719.0,
+      "spy_sma200": 738.3,
       "above_sma200": false,
-      "vol_20d": 20.1,
-      "vol_60d": 22.3,
-      "drawdown_60d": -6.06,
-      "vixy_ratio": 0.91
+      "vol_20d": 20.8,
+      "vol_60d": 22.4,
+      "drawdown_60d": -7.64,
+      "vixy_ratio": 0.96
     },
     "policy": {
       "allow_entries": false,
@@ -21,13 +21,13 @@
       "min_confidence": 1.0
     },
     "degraded": false,
-    "updated": "2026-12-30T11:30:14.221042-05:00"
+    "updated": "2026-12-31T12:44:53.365232-05:00"
   },
   "macro": {
     "allow_entries": true,
     "reasons": [
       "CALENDARIO FOMC DESACTUALIZADO \u2014 actualizar config/watchlist.json",
-      "COT non-comm neto corto (-6.0% del OI, 2026-12-21)"
+      "COT non-comm neto corto (-7.6% del OI, 2026-12-28)"
     ],
     "fomc": {
       "in_meeting": false,
@@ -38,11 +38,11 @@
     },
     "cot": {
       "market": "E-MINI S&P 500",
-      "report_date": "2026-12-21",
-      "net": -112151,
-      "net_pct_oi": -6.0,
+      "report_date": "2026-12-28",
+      "net": -142663,
+      "net_pct_oi": -7.6,
       "bias": "corto"
     },
-    "updated": "2026-12-30T11:30:15.425713-05:00"
+    "updated": "2026-12-31T12:44:54.442019-05:00"
   }
 }
